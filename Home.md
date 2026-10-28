@@ -1,6 +1,6 @@
 # SproutStudio
 
-A PlantUML IDE for macOS and Windows that works fully offline. Write diagrams with a smart editor, see
+A PlantUML IDE for macOS, Windows and Linux that works fully offline. Write diagrams with a smart editor, see
 them live, and keep them in Git, without installing Graphviz, Java or a server.
 
 ![SproutStudio editing a sequence diagram with the live preview](images/workspace.png)
@@ -9,7 +9,7 @@ them live, and keep them in Git, without installing Graphviz, Java or a server.
 
 - [Installation](Installation): download, first launch and file associations.
 - [Getting Started](Getting-Started): Quick Preview, Project mode and your first diagram.
-- [Keyboard Shortcuts](Keyboard-Shortcuts): every shortcut, for macOS and Windows.
+- [Keyboard Shortcuts](Keyboard-Shortcuts): every shortcut, for macOS, Windows and Linux.
 
 ## Using the app
 

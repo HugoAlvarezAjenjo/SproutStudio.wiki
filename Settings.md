@@ -1,6 +1,6 @@
 # Settings
 
-Open them with ⌘, on macOS (SproutStudio → Settings…) or Ctrl+, on Windows. Changes apply at once in
+Open them with ⌘, on macOS (SproutStudio → Settings…) or Ctrl+, on Windows and Linux. Changes apply at once in
 every open window. Restore defaults, at the bottom left, resets everything except the recent projects.
 
 ## Appearance
@@ -16,6 +16,7 @@ every open window. Restore defaults, at the bottom left, resets everything excep
 | Setting | Default | What it does |
 |---|---|---|
 | Font size | 13 pt | Text size in the code editor, from 10 to 24 pt. A live sample shows the result. |
+| Soft wrap | Off | Long lines continue on the next row instead of scrolling sideways. The file is not changed. Also in View → Soft Wrap (⌥Z / Alt+Z). |
 
 ## General
 

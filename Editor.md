@@ -30,7 +30,7 @@ back. Enter between `{` and `}` puts the closing brace on its own line with the 
 
 ## Editing lines
 
-| Action | macOS | Windows |
+| Action | macOS | Windows, Linux |
 |---|---|---|
 | Comment / uncomment lines | ⌘/ | Ctrl+/ |
 | Block comment `/' '/` | ⌥⌘/ | Ctrl+Alt+/ |
@@ -41,6 +41,13 @@ back. Enter between `{` and `}` puts the closing brace on its own line with the 
 
 Click the ▾ ▸ chevrons in the gutter, or use ⌘- / ⌘= (Ctrl+- / Ctrl+=) for the block at the caret and
 ⇧⌘- / ⇧⌘= (Ctrl+Shift+- / Ctrl+Shift+=) for all blocks.
+
+## Soft wrap
+
+View → Soft Wrap (⌥Z / Alt+Z, or the command palette) makes long lines continue on the next row instead
+of scrolling sideways. Only the display changes; the file keeps its lines. A wrapped line shows its
+number, error dot and fold chevron on its first row, and the current-line highlight covers all its rows.
+The default is in [Settings](Settings) → Editor.
 
 ## Find and replace
 

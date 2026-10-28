@@ -10,7 +10,7 @@ Right-click a file or folder for:
 - New Diagram… and New Folder…
 - Rename…
 - Move to Trash… (Recycle Bin on Windows): nothing is deleted for good.
-- Reveal in Finder / Show in Explorer
+- Reveal in Finder / Show in Explorer / Open Containing Folder on Linux
 
 Right-clicking the project folder row, or the empty space below the tree, creates in the project folder.
 

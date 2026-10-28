@@ -1,10 +1,10 @@
 # Keyboard Shortcuts
 
-On Windows, ⌘ becomes Ctrl and ⌥ becomes Alt. Menus and tooltips show the keys for your system.
+On Windows and Linux, ⌘ becomes Ctrl and ⌥ becomes Alt. Menus and tooltips show the keys for your system.
 
 ## Files and windows
 
-| Action | macOS | Windows |
+| Action | macOS | Windows, Linux |
 |---|---|---|
 | New diagram | ⌘N | Ctrl+N |
 | New from template | ⇧⌘N | Ctrl+Shift+N |
@@ -17,7 +17,7 @@ On Windows, ⌘ becomes Ctrl and ⌥ becomes Alt. Menus and tooltips show the ke
 
 ## Editing
 
-| Action | macOS | Windows |
+| Action | macOS | Windows, Linux |
 |---|---|---|
 | Show suggestions | ⌃Space | Ctrl+Space |
 | Indent / outdent | ⇥ / ⇧⇥ | Tab / Shift+Tab |
@@ -29,10 +29,11 @@ On Windows, ⌘ becomes Ctrl and ⌥ becomes Alt. Menus and tooltips show the ke
 | Reformat file or selection | ⌥⌘L | Ctrl+Alt+L |
 | Fold / unfold block | ⌘- / ⌘= | Ctrl+- / Ctrl+= |
 | Fold / unfold all | ⇧⌘- / ⇧⌘= | Ctrl+Shift+- / Ctrl+Shift+= |
+| Soft wrap on / off | ⌥Z | Alt+Z |
 
 ## Find
 
-| Action | macOS | Windows |
+| Action | macOS | Windows, Linux |
 |---|---|---|
 | Find | ⌘F | Ctrl+F |
 | Find and replace | ⌘R | Ctrl+R |
@@ -41,7 +42,7 @@ On Windows, ⌘ becomes Ctrl and ⌥ becomes Alt. Menus and tooltips show the ke
 
 ## Navigation and refactoring
 
-| Action | macOS | Windows |
+| Action | macOS | Windows, Linux |
 |---|---|---|
 | Go to declaration | ⌘B, ⌘-click | Ctrl+B, Ctrl+click |
 | Find usages | ⌥F7 | Alt+F7 |
@@ -50,7 +51,7 @@ On Windows, ⌘ becomes Ctrl and ⌥ becomes Alt. Menus and tooltips show the ke
 
 ## Panels and layout
 
-| Action | macOS | Windows |
+| Action | macOS | Windows, Linux |
 |---|---|---|
 | Project panel | ⌘1 | Ctrl+1 |
 | Preview | ⌘P | Ctrl+P |
@@ -62,7 +63,7 @@ On Windows, ⌘ becomes Ctrl and ⌥ becomes Alt. Menus and tooltips show the ke
 
 ## Git
 
-| Action | macOS | Windows |
+| Action | macOS | Windows, Linux |
 |---|---|---|
 | Commit | ⌘⏎ | Ctrl+Enter |
 | Roll back the changed block at the caret | ⌥⌘Z | Ctrl+Alt+Z |

@@ -13,6 +13,14 @@ The preview renders as you type. ⌘P (Ctrl+P) shows and hides it.
 When a file has more than one `@startuml … @enduml` block, the toolbar shows "1 of N" with arrows to move
 between them. Clicking a problem in the [Problems Panel](Problems-Panel) switches to its diagram.
 
+## Diagram theme
+
+The palette button in the toolbar lists the themes that come with PlantUML (`cerulean`, `sketchy`,
+`spacelab`…). Picking one writes `!theme <name>` into the diagram shown, or replaces the one it already
+has; Default removes it. It is a normal edit of the file, so ⌘Z (Ctrl+Z) undoes it, and exports and
+plantuml.com see the same theme. In a file with several diagrams it changes only the one on screen. The
+button is greyed out while the file has no complete `@startuml … @enduml` block.
+
 ## Dark diagram
 
 The sun/moon button in the toolbar (or View → Dark Diagram Preview) recolours the diagram dark. It is

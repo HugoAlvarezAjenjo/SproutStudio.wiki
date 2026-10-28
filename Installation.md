@@ -30,7 +30,24 @@ Shortcuts use Ctrl where macOS uses ⌘ and Alt where it uses ⌥. Files saved w
 
 ## Linux
 
-Not supported yet. It is planned for 1.3.0; see the [Roadmap](Roadmap).
+Builds are x64.
+
+**Ubuntu, Kubuntu, Debian and derivatives:** download the `.deb` and install it with apt, which also pulls
+in its dependencies:
+
+```bash
+sudo apt install ./sproutstudio_*.deb
+```
+
+SproutStudio appears in the applications menu, and `.puml`, `.plantuml` and `.pu` files open with it.
+`sudo apt remove sproutstudio` uninstalls it.
+
+**Other distributions (Fedora, Arch…):** download `SproutStudio-<version>-linux-x64.tar.gz`, unpack it
+anywhere and run `SproutStudio/bin/SproutStudio`. It brings its own Java, but no menu entry or file
+associations.
+
+Shortcuts use Ctrl and Alt, as on Windows. Move to Trash needs `gio`, which GNOME ships and most KDE
+desktops have too.
 
 ## Build from source
 
@@ -40,6 +57,7 @@ You need JDK 21 (Amazon Corretto 21 works). Gradle comes with the wrapper.
 ./gradlew createDistributable   # the app folder, in build/compose/binaries/main/app/
 ./gradlew packageDmg            # macOS installer
 ./gradlew packageMsi            # Windows installer, in build/compose/binaries/main/msi/
+./gradlew packageDeb            # Linux .deb, in build/compose/binaries/main/deb/ (needs fakeroot and dpkg-dev)
 ```
 
 On macOS you can install the built app directly:
@@ -48,4 +66,4 @@ On macOS you can install the built app directly:
 cp -R build/compose/binaries/main/app/SproutStudio.app /Applications/
 ```
 
-Local builds use the version in `build.gradle.kts`; override it with `-PappVersion=1.3.0`.
+Local builds use the version in `build.gradle.kts`; override it with `-PappVersion=1.4.0`.

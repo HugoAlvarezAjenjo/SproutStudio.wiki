@@ -22,7 +22,7 @@ For double-click to work, the app has to be the default for `.puml` files; see
 Open a folder (⌘O / Ctrl+O) to get the file tree, tabs, the editor and the live preview. The three
 buttons at the right of the tab bar switch the layout:
 
-| Layout | macOS | Windows |
+| Layout | macOS | Windows, Linux |
 |---|---|---|
 | Editor only | ⌥⌘1 | Ctrl+Alt+1 |
 | Editor and preview | ⌥⌘2 | Ctrl+Alt+2 |
