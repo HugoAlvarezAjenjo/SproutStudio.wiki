@@ -1,0 +1,26 @@
+' Source of images/layers.svg on the Architecture page.
+' Render: java -jar plantuml-mit.jar -tsvg -o ../images diagrams/layers.puml
+@startuml layers
+!pragma layout smetana
+skinparam shadowing false
+skinparam defaultFontName Helvetica
+skinparam rectangleRoundCorner 10
+skinparam rectangleBorderColor #888888
+skinparam arrowColor #666666
+skinparam defaultTextAlignment center
+
+rectangle "**app**\nMain · AppGraph · WindowManager · RunningInstance" as app #EEF5FF
+rectangle "**features**\none folder per feature: ViewModel + Composables\nworkspace · document · editor · preview · outline · explorer\ngit · search · problems · palette · templates · quickpreview · settings" as features #F1FBEF
+rectangle "**ui/designsystem**\ntheme · menus · shared components" as ds #FFF8E8
+rectangle "**platform**\none class per OS\ndialogs · Trash · file manager · terminal · single instance" as platform #F5F0FF
+rectangle "**services**\nIO and threads, never UI\nrender · git · files · persistence" as services #FFF1F1
+rectangle "**domain**\nplain Kotlin\nPlantUML language · editing · git diffs · sessions · text" as domain #F4F4F4
+rectangle "**core**\nused by every layer\ndispatchers · settings · i18n · os · ViewModel base" as core #EAF7F7
+
+app -down-> features
+features -down-> ds
+features -down-> platform
+features -down-> services
+services -down-> domain
+domain -down[hidden]-> core
+@enduml

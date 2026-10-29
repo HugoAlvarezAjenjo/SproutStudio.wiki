@@ -1,33 +1,40 @@
 # SproutStudio
 
-A PlantUML IDE for macOS, Windows and Linux that works fully offline. Write diagrams with a smart editor, see
-them live, and keep them in Git, without installing Graphviz, Java or a server.
+A PlantUML editor for macOS, Windows and Linux. Fully offline, nothing else to install.
 
 ![SproutStudio editing a sequence diagram with the live preview](images/workspace.png)
 
-## Start here
+## User guide
 
-- [Installation](Installation): download, first launch and file associations.
-- [Getting Started](Getting-Started): Quick Preview, Project mode and your first diagram.
-- [Keyboard Shortcuts](Keyboard-Shortcuts): every shortcut, for macOS, Windows and Linux.
+| I want to… | Page |
+|---|---|
+| Install the app | [Installation](Installation) |
+| Open a diagram, start a project | [Getting Started](Getting-Started) |
+| Write diagrams faster | [Editor](Editor) |
+| Jump to a symbol, rename it | [Navigation and Refactoring](Navigation-and-Refactoring) |
+| Manage files and tabs | [Project Tree and Tabs](Tabs-and-Project-Tree) |
+| See what a file declares | [Outline](Outline) |
+| Zoom, theme, export to SVG/PNG/PDF | [Preview and Export](Preview-and-Export) |
+| Commit, compare, branches | [Git](Git) |
+| Use C4, AWS, Azure icons | [Libraries](Libraries) |
+| Start from a ready-made diagram | [Templates](Templates) |
+| Find out why a diagram doesn't render | [Problems Panel](Problems-Panel) |
+| Change theme, font, autosave | [Settings](Settings) |
+| Learn the keys | [Keyboard Shortcuts](Keyboard-Shortcuts) |
+| Fix a problem | [FAQ](FAQ) |
 
-## Using the app
+## Developer guide
 
-- [Editor](Editor): completion, auto-closing brackets, indent, folding, find & replace, undo.
-- [Navigation and Refactoring](Navigation-and-Refactoring): Go to Declaration, Find Usages, Rename,
-  Reformat and Find in Files.
-- [Tabs and Project Tree](Tabs-and-Project-Tree): files, folders, tabs and their menus.
-- [Preview and Export](Preview-and-Export): zoom, dark preview, SVG/PNG/PDF and copy.
-- [Libraries: C4, AWS and Azure](Libraries)
-- [Templates](Templates)
-- [Problems Panel](Problems-Panel)
-- [Git](Git)
-- [Settings](Settings)
-- [FAQ and Troubleshooting](FAQ)
+| I want to… | Page |
+|---|---|
+| Build and run from source | [Build and Run](Dev-Build-and-Run) |
+| Know where code goes | [Architecture](Dev-Architecture) |
+| Follow the house rules | [Code Conventions](Dev-Conventions) |
+| Write and run tests | [Testing](Dev-Testing) |
+| Publish a version | [Releasing](Dev-Releasing) |
 
 ## Project
 
 - [Roadmap](Roadmap)
 - [Changelog](https://github.com/HugoAlvarezAjenjo/SproutStudio/blob/main/CHANGELOG.md)
-- [Contributing](https://github.com/HugoAlvarezAjenjo/SproutStudio/blob/main/CONTRIBUTING.md):
-  architecture, tests and releases, kept next to the code.
+- [Issues](https://github.com/HugoAlvarezAjenjo/SproutStudio/issues)

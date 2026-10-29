@@ -1,69 +1,56 @@
 # Installation
 
-Download the installer for your system from the
-[latest release](https://github.com/HugoAlvarezAjenjo/SproutStudio/releases/latest). The app ships its
-own Java runtime and Git library, so there is nothing else to install.
+Download from the [latest release](https://github.com/HugoAlvarezAjenjo/SproutStudio/releases/latest).
+Java and Git come inside the app.
+
+| System | File | Install |
+|---|---|---|
+| macOS (Apple Silicon) | `SproutStudio-<version>.dmg` | Drag to Applications |
+| Windows (x64) | `SproutStudio-<version>.msi` | Run it. No admin rights needed |
+| Ubuntu, Debian… (x64) | the `.deb` | `sudo apt install ./sproutstudio_*.deb` |
+| Other Linux (x64) | `SproutStudio-<version>-linux-x64.tar.gz` | Unpack, run `SproutStudio/bin/SproutStudio` |
 
 ## macOS
 
-1. Download `SproutStudio-<version>.dmg` and drag SproutStudio to Applications. The build is native
-   Apple Silicon (arm64).
-2. The app is not signed, so macOS blocks the first launch. Right-click the app → Open → Open. You only
-   need to do this once. From a terminal you can do the same with:
+**First launch is blocked** (the app isn't signed):
+right-click the app → **Open** → **Open**. Only once.
 
-   ```bash
-   xattr -dr com.apple.quarantine /Applications/SproutStudio.app
-   ```
+Or from a terminal:
 
-3. To open diagrams with a double-click: in Finder, right-click any `.puml` → Get Info → "Open with:
-   SproutStudio" → Change All….
+```bash
+xattr -dr com.apple.quarantine /Applications/SproutStudio.app
+```
+
+**Open `.puml` with a double-click:**
+right-click a `.puml` → **Get Info** → Open with: **SproutStudio** → **Change All…**
 
 ## Windows
 
-1. Download `SproutStudio-<version>.msi` (x64) and run it. It installs for your user only, without
-   administrator rights, and adds a Start menu entry and a desktop shortcut.
-2. The installer is not signed, so SmartScreen warns the first time: More info → Run anyway.
-3. `.puml`, `.plantuml` and `.pu` files open with SproutStudio.
-
-Shortcuts use Ctrl where macOS uses ⌘ and Alt where it uses ⌥. Files saved with Windows line endings
-(CRLF) keep them.
+- **SmartScreen warning** (the installer isn't signed): **More info** → **Run anyway**.
+- Adds a Start menu entry and a desktop shortcut.
+- `.puml`, `.plantuml` and `.pu` open with SproutStudio.
+- Files with Windows line endings (CRLF) keep them.
 
 ## Linux
 
-Builds are x64.
+| | `.deb` | `.tar.gz` |
+|---|---|---|
+| Menu entry and icon | ✓ | — |
+| Opens `.puml` on double-click | ✓ | — |
+| Uninstall | `sudo apt remove sproutstudio` | Delete the folder |
 
-**Ubuntu, Kubuntu, Debian and derivatives:** download the `.deb` and install it with apt, which also pulls
-in its dependencies:
+Move to Trash needs `gio` (GNOME has it, most KDE desktops too).
 
-```bash
-sudo apt install ./sproutstudio_*.deb
-```
+## One window, always
 
-SproutStudio appears in the applications menu, and `.puml`, `.plantuml` and `.pu` files open with it.
-`sudo apt remove sproutstudio` uninstalls it.
+On every system, opening a diagram while SproutStudio runs uses the app that is already open.
+No second copy starts.
 
-**Other distributions (Fedora, Arch…):** download `SproutStudio-<version>-linux-x64.tar.gz`, unpack it
-anywhere and run `SproutStudio/bin/SproutStudio`. It brings its own Java, but no menu entry or file
-associations.
+## Keys on Windows and Linux
 
-Shortcuts use Ctrl and Alt, as on Windows. Move to Trash needs `gio`, which GNOME ships and most KDE
-desktops have too.
+| macOS | Windows, Linux |
+|---|---|
+| ⌘ | Ctrl |
+| ⌥ | Alt |
 
-## Build from source
-
-You need JDK 21 (Amazon Corretto 21 works). Gradle comes with the wrapper.
-
-```bash
-./gradlew createDistributable   # the app folder, in build/compose/binaries/main/app/
-./gradlew packageDmg            # macOS installer
-./gradlew packageMsi            # Windows installer, in build/compose/binaries/main/msi/
-./gradlew packageDeb            # Linux .deb, in build/compose/binaries/main/deb/ (needs fakeroot and dpkg-dev)
-```
-
-On macOS you can install the built app directly:
-
-```bash
-cp -R build/compose/binaries/main/app/SproutStudio.app /Applications/
-```
-
-Local builds use the version in `build.gradle.kts`; override it with `-PappVersion=1.4.0`.
+Building it yourself? See [Build and Run](Dev-Build-and-Run).

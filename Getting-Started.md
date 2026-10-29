@@ -2,25 +2,31 @@
 
 ![The welcome screen](images/welcome.png)
 
-The welcome screen offers three ways in, plus your recent projects:
+## Two ways to work
 
-- **Open folder:** opens a folder as a project, in Project mode.
-- **Open file:** opens a single diagram.
-- **New diagram:** starts from a blank diagram, or from a [template](Templates).
+| | Quick Preview | Project mode |
+|---|---|---|
+| **For** | Looking at one diagram | Writing and organising diagrams |
+| **Open with** | Double-click a `.puml` | **Open folder** (⌘O) |
+| **You get** | The diagram, nothing else | Tree, tabs, editor, preview, Git |
+| **Refreshes** | When the file changes on disk | As you type |
+| **Go further** | **Edit Diagram** (⌘E) | — |
 
-## Quick Preview
+## The project window
 
-Double-click a `.puml` in Finder or File Explorer and SproutStudio shows the diagram at once, in a small
-window without the editor. It refreshes by itself when the file changes, even if you edit it in another
-program. Edit Diagram (⌘E / Ctrl+E) opens it in the full editor; ⌘W / Ctrl+W closes the window.
+![The project window](images/workspace.png)
 
-For double-click to work, the app has to be the default for `.puml` files; see
-[Installation](Installation).
+**Left stripe**, top to bottom. Click again to hide the panel.
 
-## Project mode
+| Panel | What's in it | macOS | Windows, Linux |
+|---|---|---|---|
+| Project | The file tree | ⌘1 | Ctrl+1 |
+| Find in Files | Search the whole project | ⇧⌘F | Ctrl+Shift+F |
+| Commit | Changes, commit, stash | ⌘0 | Ctrl+0 |
+| [Outline](Outline) | What the file declares | ⌘7 | Ctrl+7 |
+| [Templates](Templates) | Blocks to insert | — | — |
 
-Open a folder (⌘O / Ctrl+O) to get the file tree, tabs, the editor and the live preview. The three
-buttons at the right of the tab bar switch the layout:
+**Layout buttons**, right end of the tab bar:
 
 | Layout | macOS | Windows, Linux |
 |---|---|---|
@@ -28,31 +34,47 @@ buttons at the right of the tab bar switch the layout:
 | Editor and preview | ⌥⌘2 | Ctrl+Alt+2 |
 | Preview only | ⌥⌘3 | Ctrl+Alt+3 |
 
-The stripe on the left switches the side panel: Project, Find in Files, Commit and Templates.
+**Bottom:** the [Problems panel](Problems-Panel) and the status bar (Git branch, problem count).
 
 ## Your first diagram
 
-1. Open a folder, then right-click in the Project tree → New Diagram….
-2. Type `@st` and press Enter to pick a template, or write one yourself:
+1. **Open folder** (⌘O).
+2. Right-click the tree → **New Diagram…**
+3. Type `@st` → Enter → pick a [template](Templates). Or write:
 
    ```plantuml
    @startuml
    actor Customer
-   participant Shop
    Customer -> Shop: order pizza
    Shop --> Customer: pizza
    @enduml
    ```
 
-3. The preview updates as you type. Errors show in the [Problems Panel](Problems-Panel).
-4. Autosave is on, so there is nothing to save. To export, see [Preview and Export](Preview-and-Export).
+4. The preview follows as you type.
+5. Nothing to save: autosave is on.
 
-A file can hold several `@startuml … @enduml` blocks; the preview shows one at a time, with arrows to
-move between them.
+One file can hold several `@startuml … @enduml` blocks. The preview shows one at a time, with arrows.
 
 ## The command palette
 
-Press Shift twice (or ⇧⌘P / Ctrl+Shift+P) to search every action, template, diagram in the project and
-recent project by name. Recently used actions come first.
+**Shift Shift** (or ⇧⌘P) finds anything:
+
+- actions
+- templates
+- diagrams in the project
+- recent projects
+
+Recent actions come first.
 
 ![The command palette](images/command-palette.png)
+
+## Right-click everywhere
+
+Every area has its own menu, with the shortcut next to each entry:
+
+| Right-click on | You get |
+|---|---|
+| The editor | Navigation, code, find, Git, export, clipboard. See [Editor](Editor#right-click-menu) |
+| A file or folder | Create, copy path, export, Git, rename, trash. See [Project Tree](Tabs-and-Project-Tree#right-click-menu) |
+| A tab | Close variants, copy path, show in Finder |
+| A file in the Commit panel | Open, compare, history, rollback |

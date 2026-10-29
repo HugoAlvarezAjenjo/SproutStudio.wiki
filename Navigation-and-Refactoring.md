@@ -1,30 +1,38 @@
 # Navigation and Refactoring
 
-These work on participants, classes, `!procedure`, `!function`, `!define` and `$variables`, also across
-local `!include`s.
+Works on participants, classes, `!procedure`, `!function`, `!define` and `$variables`,
+also through local `!include`s.
 
-## Go to Declaration
+| Action | macOS | Windows, Linux | What it does |
+|---|---|---|---|
+| Go to Declaration | ⌘B, ⌘-click | Ctrl+B, Ctrl+click | Jumps to where it's declared. On `!include`, opens the file |
+| Back / forward | ⌥⌘← / ⌥⌘→ | Ctrl+Alt+← / → | Through your jumps |
+| Find Usages | ⌥F7 | Alt+F7 | Lists every use |
+| Rename Symbol | ⇧F6 | Shift+F6 | Renames every use, in this file and its includes |
+| Reformat Code | ⌥⌘L | Ctrl+Alt+L | Fixes spacing in the file or selection |
 
-⌘B or ⌘-click (Ctrl+B or Ctrl+click) jumps to where the symbol at the caret is declared, also in included
-files. On an `!include` line it opens that file. ⌥⌘← / ⌥⌘→ (Ctrl+Alt+← / Ctrl+Alt+→) go back and forward
-through your jumps.
+All of them are also in the editor's [right-click menu](Editor#right-click-menu).
 
-## Find Usages
+## Rename
 
-⌥F7 (Alt+F7) lists every usage of the symbol at the caret.
+- Also renames in the diagrams that include this file.
+- Refuses names that would break the diagram, and says why.
 
-## Rename Symbol
+## Reformat
 
-⇧F6 (Shift+F6) renames every usage at once, in the current file, in the files it includes and in the
-diagrams that include it. Names that would break the diagram are refused, with the reason.
+Touches only spacing PlantUML ignores. The diagram never changes.
 
-## Reformat Code
-
-⌥⌘L (Ctrl+Alt+L) reformats the file, or only the selection: block indentation, spaces around arrows,
-member visibility in classes, trailing spaces and blank lines. It only touches whitespace that PlantUML
-ignores, so the diagram never changes.
+- block indentation
+- spaces around arrows
+- class member visibility
+- trailing spaces, blank lines
 
 ## Find in Files
 
-⇧⌘F (Ctrl+Shift+F), or the search icon in the left stripe, searches every diagram in the project, with
-match case, whole words and regex. Click a result to open it at that line.
+**⇧⌘F** (Ctrl+Shift+F), or the search icon in the left stripe.
+
+- Searches every diagram in the project.
+- Match case · whole words · regex.
+- Click a result → opens at that line.
+
+To see everything a file declares at once, use the [Outline](Outline).

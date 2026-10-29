@@ -1,35 +1,59 @@
-# Tabs and Project Tree
+# Project Tree and Tabs
 
 ## Project tree
 
-⌘1 (Ctrl+1) shows and hides the project panel. Diagrams get their own icon; with [Git](Git), names are
-coloured by status.
+**⌘1** (Ctrl+1) shows or hides it.
 
-Right-click a file or folder for:
+- Diagrams have their own icon.
+- In a Git repository, names are coloured by [status](Git#changes-in-the-editor).
+- Open tabs follow renames and moves.
 
-- New Diagram… and New Folder…
-- Rename…
-- Move to Trash… (Recycle Bin on Windows): nothing is deleted for good.
-- Reveal in Finder / Show in Explorer / Open Containing Folder on Linux
+| Do | Result |
+|---|---|
+| Drag a file onto a folder | Moves it |
+| Drop on the project row or empty space | Moves it to the top |
+| ⌥⌘Y (Ctrl+Alt+Y) | Refreshes the tree |
 
-Right-clicking the project folder row, or the empty space below the tree, creates in the project folder.
+### Right-click menu
 
-Drag a file or folder onto another folder to move it. Drop it on the project folder row or on the empty
-space to move it to the top. Open tabs follow renames and moves.
+| On a file | On a folder | On the project folder |
+|---|---|---|
+| Open | — | — |
+| New Diagram… · New Folder… | New Diagram… · New Folder… | New Diagram… · New Folder… |
+| Copy Path · Copy Relative Path · Duplicate | Copy Path · Copy Relative Path | Copy Path |
+| Export ▸ Copy Image, SVG, PNG, PDF | — | — |
+| Compare with HEAD · Show Diff · History · Rollback… | — | — |
+| Add to .gitignore | Add to .gitignore | — |
+| — | Expand All · Collapse All | Expand All · Collapse All · Refresh Files |
+| — | Open in Terminal | Open in Terminal |
+| Rename… · Show in Finder · Move to Trash | Rename… · Show in Finder · Move to Trash | Show in Finder |
 
-⌥⌘Y (Ctrl+Alt+Y) refreshes the tree.
+Notes:
+
+- **Git entries** only in a repository. Rollback only when the file has changes.
+- **Copy Relative Path** uses `/` on every system. Handy for `!include`.
+- **Duplicate** makes `name-copy.puml`, unsaved edits included, and opens it.
+- **Export** works without opening the file. An open tab's unsaved text is what gets exported.
+  A file with several diagrams exports the first one.
+- **Show in Finder** is Show in Explorer on Windows and Open Containing Folder on Linux.
+- **Move to Trash** never deletes for good (Recycle Bin on Windows).
 
 ## Tabs
 
-- **Reorder:** drag a tab. Hold it at the edge of the bar to scroll to tabs that are out of sight. The
-  order is kept with the session.
-- **Close:** the × on the tab, or middle-click it. If it has unsaved changes it asks first.
-- **Right-click a tab** for Close, Close Other Tabs, Close Tabs to the Left, Close Tabs to the Right,
-  Close All, Copy Path and Show in Finder / Explorer. Options that would do nothing are hidden: Close
-  Tabs to the Left on the first tab, or Copy Path on a diagram that was never saved. Closing several tabs
-  asks once about all the unsaved ones.
+| Do | Result |
+|---|---|
+| Drag a tab | Reorders. Hold at the edge to scroll |
+| × or middle-click | Closes. Asks first if unsaved |
+| Right-click | The tab menu |
+
+**Tab menu:**
+
+- Close (⌘W) · Close Others · Close to the Left · Close to the Right · Close All
+- Copy Path · Show in Finder
+
+Entries that would do nothing are hidden. Closing several tabs asks once about the unsaved ones.
 
 ## Session
 
-With Restore session on ([Settings](Settings) → General), SproutStudio reopens your projects on launch,
-each with its tabs and the caret where you left it.
+[Settings](Settings) → General → **Restore session** (on by default):
+projects reopen with their tabs and caret.

@@ -2,70 +2,94 @@
 
 ## Completion
 
-Suggestions appear as you type and know the diagram you are in. They include:
+Suggestions show as you type. **⌃Space** (Ctrl+Space) asks for them.
 
-- keywords for the current diagram type, also matched by initials (`sp` → `Sequence.puml`);
-- your own participants and classes;
-- `!theme` names, and colours after `#`;
-- local files after `!include `, one folder at a time;
-- the bundled libraries after `!include <` (see [Libraries](Libraries)).
+| You type | You get |
+|---|---|
+| Start of a line | Keywords for this diagram type. Initials work: `sp` → `Sequence.puml` |
+| A name | Your participants and classes |
+| `!theme ` | Theme names |
+| `#` | Colours |
+| `!include ` | Local files, one folder at a time |
+| `!include <` | Bundled [libraries](Libraries) |
+| `@st` + Enter | [Templates](Templates) |
 
-⌃Space (Ctrl+Space on Windows) shows the suggestions at any time. `@st` + Enter offers the
-[templates](Templates).
+## Typing helpers
 
-## Brackets and quotes
+| Type | Result |
+|---|---|
+| `{` `(` `[` `"` | The closer is added |
+| The closer, just before an added one | Steps over it |
+| Backspace on a fresh pair | Removes both |
+| A bracket over a selection | Wraps it |
+| Enter after `alt`, `loop`, `if`, `{` | Indents one level |
+| `end`, `else`, `}` | Snaps back one level |
+| Enter between `{` and `}` | `}` on its own line, caret inside |
 
-Typing `{`, `(`, `[` or `"` adds the closer. As in VS Code:
-
-- typing the closer steps over it, but only over closers the editor added itself, so typing `)` in front
-  of a `)` that was already in the file types a new one;
-- Backspace on a pair that was just added removes both halves;
-- typing one over a selection wraps the selection.
-
-## Indent
-
-Enter indents smartly: `alt`, `loop`, `if`, `{` and similar open a level, and `end`, `else` and `}` snap
-back. Enter between `{` and `}` puts the closing brace on its own line with the caret indented between.
-⇥ / ⇧⇥ indent and outdent the selected lines.
-
-## Editing lines
+## Line actions
 
 | Action | macOS | Windows, Linux |
 |---|---|---|
-| Comment / uncomment lines | ⌘/ | Ctrl+/ |
+| Comment lines | ⌘/ | Ctrl+/ |
 | Block comment `/' '/` | ⌥⌘/ | Ctrl+Alt+/ |
 | Duplicate line | ⌘D | Ctrl+D |
 | Move lines up / down | ⌥↑ / ⌥↓ | Alt+↑ / Alt+↓ |
+| Indent / outdent | ⇥ / ⇧⇥ | Tab / Shift+Tab |
+| Undo / redo | ⌘Z / ⇧⌘Z | Ctrl+Z / Ctrl+Shift+Z |
+
+Undo is one step per command. Typing is grouped. Caret and selection come back too.
 
 ## Folding
 
-Click the ▾ ▸ chevrons in the gutter, or use ⌘- / ⌘= (Ctrl+- / Ctrl+=) for the block at the caret and
-⇧⌘- / ⇧⌘= (Ctrl+Shift+- / Ctrl+Shift+=) for all blocks.
+| Action | macOS | Windows, Linux |
+|---|---|---|
+| Fold / unfold block | ⌘- / ⌘= | Ctrl+- / Ctrl+= |
+| Fold / unfold all | ⇧⌘- / ⇧⌘= | Ctrl+Shift+- / Ctrl+Shift+= |
 
-## Soft wrap
-
-View → Soft Wrap (⌥Z / Alt+Z, or the command palette) makes long lines continue on the next row instead
-of scrolling sideways. Only the display changes; the file keeps its lines. A wrapped line shows its
-number, error dot and fold chevron on its first row, and the current-line highlight covers all its rows.
-The default is in [Settings](Settings) → Editor.
+Or click the ▾ ▸ in the gutter.
 
 ## Find and replace
 
-⌘F / Ctrl+F finds, ⌘R / Ctrl+R finds and replaces. The bar has Cc (match case), W (whole words) and .*
-(regex; use `$1` for groups in the replacement). Enter / ⇧Enter (or ⌘G / ⇧⌘G) go to the next and previous
-match; Esc closes the bar. To search the whole project, see
-[Find in Files](Navigation-and-Refactoring#find-in-files).
+| Action | macOS | Windows, Linux |
+|---|---|---|
+| Find | ⌘F | Ctrl+F |
+| Find and replace | ⌘R | Ctrl+R |
+| Next / previous | ⏎ / ⇧⏎ | Enter / Shift+Enter |
+| Close | Esc | Esc |
 
-## Undo and redo
+Bar toggles: **Cc** match case · **W** whole words · **.\*** regex (`$1` in the replacement).
 
-⌘Z / ⇧⌘Z (Ctrl+Z / Ctrl+Shift+Z). Every command (reformat, move, comment, duplicate, completion, palette
-actions) is its own step; typing is grouped like in IntelliJ. Undo also restores the caret and the
-selection.
+Whole project: [Find in Files](Navigation-and-Refactoring#find-in-files).
+
+## Selecting
+
+Drag past the top or bottom edge: the text scrolls and the selection keeps growing.
+The further out, the faster.
+
+## Right-click menu
+
+Right-click moves the caret to that spot, unless you click inside the selection.
+
+| Group | Entries |
+|---|---|
+| Navigation (on a symbol) | Go to Declaration · Find Usages · Rename Symbol… |
+| Code | Comment · Reformat Code · Fold · Unfold |
+| Find | Find… · Replace… · Find in Files (starts with the selection) |
+| Git (in a repository) | Rollback Lines (on a change) · Compare with HEAD · Show History |
+| Diagram | Copy Diagram Image · Export ▸ SVG, PNG, PDF |
+| Clipboard | Cut · Copy · Paste · Select All |
+
+Copy and Export use the diagram shown in the preview.
+
+## Soft wrap
+
+**⌥Z** (Alt+Z): long lines wrap instead of scrolling sideways. The file doesn't change.
+Default in [Settings](Settings) → Editor.
 
 ## Saving
 
-Autosave is on by default: diagrams are saved a second after you stop typing, and when you switch tab or
-app. Turn it off in File → Save Automatically or in [Settings](Settings). ⌘S / ⇧⌘S (Ctrl+S /
-Ctrl+Shift+S) save and save as.
-
-The editor font size is in [Settings](Settings) → Editor.
+| | |
+|---|---|
+| Autosave | On. One second after you stop typing, and on tab or app switch |
+| Turn off | File → Save Automatically, or [Settings](Settings) |
+| Save / Save as | ⌘S / ⇧⌘S (Ctrl+S / Ctrl+Shift+S) |

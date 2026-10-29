@@ -1,15 +1,13 @@
 # Templates
 
-SproutStudio has ready-made diagrams and blocks for UML (sequence, class, activity, state, use case,
-component, object, deployment, entity-relationship), C4, AWS, Azure, mindmap, Gantt, JSON and wireframes.
-Each shows a live thumbnail.
+Ready-made diagrams and blocks, each with a live thumbnail.
 
-There are three ways to use them:
+**Covers:** sequence · class · activity · state · use case · component · object · deployment ·
+entity-relationship · C4 · AWS · Azure · mindmap · Gantt · JSON · wireframes
 
-- **Gallery:** ⇧⌘N (Ctrl+Shift+N) or File → New from Template… opens a new diagram from the template you
-  pick. Type to filter.
-- **Templates panel:** the grid icon in the left stripe shows the same catalogue as a narrow list. Click
-  a row to insert it at the caret.
-- **In the editor:** type `@st` and press Enter to choose one.
-
-The command palette (Shift Shift) also finds templates by name.
+| Where | How | Result |
+|---|---|---|
+| Gallery | ⇧⌘N (Ctrl+Shift+N), or File → New from Template… | A new diagram. Type to filter |
+| Templates panel | Grid icon in the left stripe | Click to insert at the caret |
+| Editor | `@st` + Enter | Pick one, inserted in place |
+| Command palette | Shift Shift, type its name | Finds it by name |

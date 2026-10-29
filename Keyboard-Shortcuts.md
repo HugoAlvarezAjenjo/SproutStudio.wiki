@@ -1,6 +1,6 @@
 # Keyboard Shortcuts
 
-On Windows and Linux, ⌘ becomes Ctrl and ⌥ becomes Alt. Menus and tooltips show the keys for your system.
+⌘ → Ctrl · ⌥ → Alt on Windows and Linux. Menus and tooltips show your system's keys.
 
 ## Files and windows
 
@@ -11,6 +11,8 @@ On Windows and Linux, ⌘ becomes Ctrl and ⌥ becomes Alt. Menus and tooltips s
 | Open folder | ⌘O | Ctrl+O |
 | Open diagram | ⇧⌘O | Ctrl+Shift+O |
 | Save / Save as | ⌘S / ⇧⌘S | Ctrl+S / Ctrl+Shift+S |
+| Close tab / window | ⌘W | Ctrl+W |
+| Edit diagram (Quick Preview) | ⌘E | Ctrl+E |
 | Settings | ⌘, | Ctrl+, |
 | Quit | ⌘Q | Ctrl+Q |
 | Command palette | Shift Shift, ⇧⌘P, ⇧⌘A | Shift Shift, Ctrl+Shift+P, Ctrl+Shift+A |
@@ -56,6 +58,7 @@ On Windows and Linux, ⌘ becomes Ctrl and ⌥ becomes Alt. Menus and tooltips s
 | Project panel | ⌘1 | Ctrl+1 |
 | Preview | ⌘P | Ctrl+P |
 | Problems panel | ⌘6 | Ctrl+6 |
+| Outline panel | ⌘7 | Ctrl+7 |
 | Commit panel | ⌘0 | Ctrl+0 |
 | Jump to commit message | ⌘K | Ctrl+K |
 | Editor only / both / preview only | ⌥⌘1 / ⌥⌘2 / ⌥⌘3 | Ctrl+Alt+1 / Ctrl+Alt+2 / Ctrl+Alt+3 |
@@ -73,7 +76,7 @@ On Windows and Linux, ⌘ becomes Ctrl and ⌥ becomes Alt. Menus and tooltips s
 | Action | Where |
 |---|---|
 | Middle-click | A tab: close it. The preview: pan. |
-| Right-click | A tab or the Project tree: their menus. |
-| Drag | A tab: reorder. The Project tree: move files. The preview: pan. |
+| Right-click | Editor, tabs, Project tree, Commit panel: their menus. |
+| Drag | A tab: reorder. The Project tree: move files. The preview: pan. A selection past the edge: scroll. |
 | Wheel / ⇧+wheel | The preview: zoom at the pointer / pan. |
 | Double-click | The preview: fit to window. |

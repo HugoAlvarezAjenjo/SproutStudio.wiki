@@ -1,14 +1,25 @@
 # Problems Panel
 
+Every PlantUML error in the file. Not just the first.
+
 ![A syntax error in the editor, the preview and the Problems panel](images/workspace-problems-panel.png)
 
-The Problems panel at the bottom of the editor lists every error PlantUML finds: across all the diagram
-blocks in the file, and every bad line within a block, not just the first one PlantUML stops at. The
-same lines are marked in red in the editor.
+**Open it:**
 
-- Open it with ⌘6 (Ctrl+6), View → Show Problems, or by clicking the problem count in the status bar.
-- Each row shows the message and where it is: "Diagram 2 · line 7", or just "line 7" in a file with one
-  diagram.
-- Clicking a row jumps to that line and switches the preview to that diagram.
-- The header always shows "No problems" or the error count. The list stays collapsed until you open it,
-  and remembers whether it was open.
+- ⌘6 (Ctrl+6)
+- View → Show Problems
+- Click the problem count in the status bar
+
+**Each row:**
+
+- the message
+- where: "Diagram 2 · line 7", or "line 7" with one diagram
+- click → jumps to the line and shows that diagram in the preview
+
+**Also:**
+
+- Bad lines are red in the editor.
+- The header always says "No problems" or the count.
+- Remembers whether it was open.
+
+Still stuck? [FAQ → A diagram doesn't render](FAQ#a-diagram-doesnt-render).

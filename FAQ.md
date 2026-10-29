@@ -1,21 +1,17 @@
 # FAQ and Troubleshooting
 
-## Why are remote `!include`s refused?
-
-SproutStudio is 100% offline: it never makes network calls, so a diagram can't leak to, or depend on,
-a server. `!include https://…` and `!includeurl` are refused with an error. Download the file next to
-your diagram and include it locally, or use the bundled [libraries](Libraries) (C4, AWS, Azure and the
-rest of the stdlib).
-
-## Why doesn't it use Graphviz?
-
-PlantUML runs inside the app with its pure-Java layout engine, Smetana, so there is nothing to install.
-Smetana handles the usual diagrams, but layouts can differ slightly from a Graphviz-based renderer like
-plantuml.com, and a few Graphviz-only features may not be available.
+| Problem | Go to |
+|---|---|
+| macOS won't open the app | [↓](#macos-says-the-app-cant-be-opened-or-is-damaged) |
+| Windows warns about the installer | [↓](#windows-smartscreen-warns-about-the-installer) |
+| A diagram doesn't render | [↓](#a-diagram-doesnt-render) |
+| Double-click doesn't open SproutStudio | [↓](#double-clicking-a-puml-doesnt-open-sproutstudio) |
+| `!include https://…` fails | [↓](#why-are-remote-includes-refused) |
+| Layout differs from plantuml.com | [↓](#why-doesnt-it-use-graphviz) |
 
 ## macOS says the app "can't be opened" or is "damaged"
 
-The app is not signed. Right-click it → Open the first time, or run:
+The app isn't signed. Right-click it → **Open**, once. Or:
 
 ```bash
 xattr -dr com.apple.quarantine /Applications/SproutStudio.app
@@ -23,22 +19,39 @@ xattr -dr com.apple.quarantine /Applications/SproutStudio.app
 
 ## Windows SmartScreen warns about the installer
 
-The `.msi` is not signed. Click More info → Run anyway.
+The `.msi` isn't signed. **More info** → **Run anyway**.
 
 ## A diagram doesn't render
 
-1. Open the [Problems Panel](Problems-Panel) (⌘6 / Ctrl+6): it lists every error with its line, and
-   clicking one takes you there.
-2. Check the file has `@startuml` and `@enduml`.
-3. If the error points at an `!include`, check the path is local and relative to the diagram.
+1. Open the [Problems Panel](Problems-Panel) (⌘6 / Ctrl+6). Click an error to go there.
+2. Check for `@startuml` and `@enduml`.
+3. Error on an `!include`? The path must be local, relative to the diagram.
 
 ## Double-clicking a `.puml` doesn't open SproutStudio
 
-On macOS, set it as the default app: right-click a `.puml` → Get Info → "Open with: SproutStudio" →
-Change All…. On Windows, the installer registers `.puml`, `.plantuml` and `.pu`; if another app took
-them over, choose SproutStudio in "Open with".
+| System | Fix |
+|---|---|
+| macOS | Right-click a `.puml` → Get Info → Open with: SproutStudio → **Change All…** |
+| Windows | Right-click → Open with → SproutStudio |
+| Linux | Install the `.deb`. The `.tar.gz` adds no file associations |
+
+## Why are remote `!include`s refused?
+
+The app never goes online, so a diagram can't leak to a server or depend on one.
+
+- Download the file next to your diagram, include it locally.
+- Or use the bundled [libraries](Libraries).
+
+## Why doesn't it use Graphviz?
+
+- PlantUML's pure-Java layout (Smetana) runs inside the app. Nothing to install.
+- Usual diagrams are fine.
+- Layouts can differ a bit from plantuml.com. A few Graphviz-only features are missing.
 
 ## Where do I report a bug?
 
-In the [issues](https://github.com/HugoAlvarezAjenjo/SproutStudio/issues). Include the version (on the
-welcome screen), your system and, if you can, the diagram.
+[Issues](https://github.com/HugoAlvarezAjenjo/SproutStudio/issues). Include:
+
+- the version (welcome screen)
+- your system
+- the diagram, if you can
